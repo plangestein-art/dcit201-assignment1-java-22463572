@@ -10,14 +10,40 @@
 
 ```text
 dcit201-assignment1-java/
+
+dcit201-assignment1-java-YourStudentID/
 │
 ├── q1-encapsulation/
+│   ├── MoMoWallet.java
+│   └── WalletTest.java
+│
 ├── q2-inheritance/
+│   ├── Vehicle.java
+│   ├── Trotro.java
+│   ├── Taxi.java
+│   ├── IntercityBus.java
+│   ├── VipBus.java
+│   └── VehicleTest.java
+│
 ├── q3-polymorphism/
+│   ├── Employee.java
+│   ├── HourlyEmployee.java
+│   ├── CommissionEmployee.java
+│   ├── Intern.java
+│   ├── Payroll.java
+│   └── PayrollTest.java
+│
 ├── q4-abstraction/
+│   ├── Notification.java
+│   ├── Schedulable.java
+│   ├── SmsNotification.java
+│   ├── EmailNotification.java
+│   ├── PushNotification.java
+│   ├── NotificationService.java
+│   └── NotificationTest.java
+│
 ├── README.md
-└── .gitignore
-```
+└── .gitignore``
 
 ## How to Compile and Run
 
